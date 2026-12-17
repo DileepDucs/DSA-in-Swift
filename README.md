@@ -20,13 +20,32 @@ with the Swift developer community.
 ---
 
 ## 📑 Table of Contents
-
+- [LeetCode Solutions](#leetcode-solutions)
 - [Data Structures](#data-structures)
 - [Algorithms](#algorithms)
 - [Problem-Solving Patterns](#problem-solving-patterns)
 - [My Approach](#my-approach)
 - [Getting Started](#getting-started)
 - [Technical Articles](#technical-articles)
+
+## LeetCode Solutions
+
+A growing collection of LeetCode problems solved in Swift,
+with detailed explanations, visual examples, complexity
+analysis and Swift-specific implementation considerations.
+
+Each solution can be explored independently without
+opening the Xcode project.
+
+### Graphs
+
+| # | Problem | Difficulty | Approach | Time | Space | Solution |
+|---|---------|------------|----------|------|-------|----------|
+| 200 | [Number of Islands](./LeetCode/Graphs/0200-Number-of-Islands/) | 🟠 Medium | DFS, Flood Fill | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/0200-Number-of-Islands/Solution.swift) |
+
+[Browse all LeetCode solutions →](./LeetCode/)
+
+---
 
 ## Data Structures
 
