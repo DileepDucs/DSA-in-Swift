@@ -40,8 +40,11 @@ opening the Xcode project.
 ### Graphs
 
 | # | Problem | Difficulty | Approach | Time | Space | Solution |
-|---|---------|------------|----------|------|-------|----------|
-| 200 | [Number of Islands](./LeetCode/Graphs/0200-Number-of-Islands/) | 🟠 Medium | DFS, Flood Fill | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/0200-Number-of-Islands/Solution.swift) |
+|---|---|---|---|---|---|---|
+| 200 | [Number of Islands](./LeetCode/Graphs/0200-Number-of-Islands/) | 🟠 Medium | DFS | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/0200-Number-of-Islands/Solution.swift) |
+| 1254 | [Number of Closed Islands](./LeetCode/Graphs/1254-Number-of-Closed-Islands/) | 🟠 Medium | DFS + Boundary Detection | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/1254-Number-of-Closed-Islands/Solution.swift) |
+
+
 
 [Browse all LeetCode solutions →](./LeetCode/)
 
