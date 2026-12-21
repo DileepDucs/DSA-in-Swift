@@ -47,9 +47,6 @@ opening the Xcode project.
 
 [Browse all LeetCode solutions →](./LeetCode/)
 
-
-[Browse all LeetCode solutions →](./LeetCode/)
-
 ---
 
 ## Data Structures
