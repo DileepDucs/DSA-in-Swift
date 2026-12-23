@@ -51,6 +51,7 @@ opening the Xcode project.
 | # | Problem | Difficulty | Approach | Time | Space | Solution |
 |---|---------|------------|----------|------|-------|----------|
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse Integer | O(log n) | O(1) | [Swift](./LeetCode/Math/0009-Palindrome-Number/Solution.swift) · [Explanation](./LeetCode/Math/0009-Palindrome-Number/README.md) |
+| 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Reverse Traversal + Switch | O(n) | O(1) | [Swift](./LeetCode/Math/0013-Roman-to-Integer/Solution.swift) · [Explanation](./LeetCode/Math/0013-Roman-to-Integer/README.md) |
 
 [Browse all LeetCode solutions →](./LeetCode/)
 
