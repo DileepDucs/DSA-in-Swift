@@ -45,6 +45,13 @@ opening the Xcode project.
 | 733 | [Flood Fill](./LeetCode/Graphs/0733-Flood-Fill/) | 🟢 Easy | DFS + Recoloring | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/0733-Flood-Fill/Solution.swift) |
 | 1254 | [Number of Closed Islands](./LeetCode/Graphs/1254-Number-of-Closed-Islands/) | 🟠 Medium | DFS + Boundary Detection | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/1254-Number-of-Closed-Islands/Solution.swift) |
 
+
+### Math
+
+| # | Problem | Difficulty | Approach | Time | Space | Solution |
+|---|---------|------------|----------|------|-------|----------|
+| 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse Integer | O(log n) | O(1) | [Swift](./LeetCode/Math/0009-Palindrome-Number/Solution.swift) · [Explanation](./LeetCode/Math/0009-Palindrome-Number/README.md) |
+
 [Browse all LeetCode solutions →](./LeetCode/)
 
 ---
