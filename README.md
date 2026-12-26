@@ -44,6 +44,7 @@ opening the Xcode project.
 | 200 | [Number of Islands](./LeetCode/Graphs/0200-Number-of-Islands/) | 🟠 Medium | DFS | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/0200-Number-of-Islands/Solution.swift) |
 | 733 | [Flood Fill](./LeetCode/Graphs/0733-Flood-Fill/) | 🟢 Easy | DFS + Recoloring | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/0733-Flood-Fill/Solution.swift) |
 | 1254 | [Number of Closed Islands](./LeetCode/Graphs/1254-Number-of-Closed-Islands/) | 🟠 Medium | DFS + Boundary Detection | O(m × n) | O(m × n) | [Swift](./LeetCode/Graphs/1254-Number-of-Closed-Islands/Solution.swift) |
+| 207 | [Course Schedule](./0207-Course-Schedule/) | 🟠 Medium | BFS + Topological Sort (Kahn's Algorithm) | O(V² + E) | O(V + E) | [Swift](./0207-Course-Schedule/Solution.swift) |
 
 
 ### Math
