@@ -19,11 +19,20 @@ Checked boxes mark completed exercises. Each exercise counts once, even when sev
 
 ## 1. Two pointers
 
-In a sorted array, move the left pointer right when the sum is too small. Move the right pointer left when it is too large.
+Use two pointers to traverse an array, string or linked list efficiently.
+Depending on the problem, move them in opposite directions, the same direction or at different speeds.
 
 - [x] [167 · Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 - [x] [11 · Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
 - [x] [125 · Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+- [ ] [283 · Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+- [ ] [26 · Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
+- [ ] [88 · Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
+- [ ] [680 · Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
+- [ ] [141 · Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)
+- [ ] [15 · 3Sum](https://leetcode.com/problems/3sum/)
+- [ ] [16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/)
+- [ ] [42 · Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 
 ## 2. Sliding window
 
