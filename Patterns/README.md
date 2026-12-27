@@ -26,13 +26,13 @@ Depending on the problem, move them in opposite directions, the same direction o
 - [x] [11 · Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
 - [x] [125 · Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 - [x] [283 · Move Zeroes](https://leetcode.com/problems/move-zeroes/)
-- [ ] [26 · Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
-- [ ] [88 · Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
-- [ ] [680 · Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
-- [ ] [141 · Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)
-- [ ] [15 · 3Sum](https://leetcode.com/problems/3sum/)
+- [x] [26 · Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
+- [x] [88 · Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
+- [x] [680 · Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
+- [x] [141 · Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)
+- [x] [15 · 3Sum](https://leetcode.com/problems/3sum/)
 - [ ] [16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/)
-- [ ] [42 · Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+- [x] [42 · Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 
 ## 2. Sliding window
 
