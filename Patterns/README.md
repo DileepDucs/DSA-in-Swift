@@ -25,7 +25,7 @@ Depending on the problem, move them in opposite directions, the same direction o
 - [x] [167 · Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
 - [x] [11 · Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
 - [x] [125 · Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
-- [ ] [283 · Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+- [x] [283 · Move Zeroes](https://leetcode.com/problems/move-zeroes/)
 - [ ] [26 · Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
 - [ ] [88 · Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
 - [ ] [680 · Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
