@@ -28,6 +28,13 @@ with the Swift developer community.
 - [Getting Started](#getting-started)
 - [Technical Articles](#technical-articles)
 
+## 🧠 Problem-Solving Patterns
+
+A learning roadmap covering 30 essential DSA patterns,
+key techniques and practice problems in Swift.
+
+- [Explore 30 Problem-Solving Patterns](./Patterns/README.md)
+
 ## LeetCode Solutions
 
 A growing collection of LeetCode problems solved in Swift,
