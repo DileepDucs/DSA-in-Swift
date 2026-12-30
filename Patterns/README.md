@@ -31,7 +31,7 @@ Depending on the problem, move them in opposite directions, the same direction o
 - [x] [680 · Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/)
 - [x] [141 · Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)
 - [x] [15 · 3Sum](https://leetcode.com/problems/3sum/)
-- [ ] [16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/)
+- [x] [16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/)
 - [x] [42 · Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
 
 ## 2. Sliding window
