@@ -61,6 +61,12 @@ opening the Xcode project.
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse Integer | O(log n) | O(1) | [Swift](./LeetCode/Math/0009-Palindrome-Number/Solution.swift) · [Explanation](./LeetCode/Math/0009-Palindrome-Number/README.md) |
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Reverse Traversal + Switch | O(n) | O(1) | [Swift](./LeetCode/Math/0013-Roman-to-Integer/Solution.swift) · [Explanation](./LeetCode/Math/0013-Roman-to-Integer/README.md) |
 
+### Strings
+
+| # | Problem | Difficulty | Approach | Time | Space | Solution |
+|---|---|---|---|---|---|---|
+| 0008 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | 🟠 Medium | Single Pass + String Parsing | O(n) | O(1) | [Swift](LeetCode/Strings/0008-String-to-Integer-atoi/Solution.swift) · [Explanation](LeetCode/Strings/0008-String-to-Integer-atoi/README.md) |
+
 [Browse all LeetCode solutions →](./LeetCode/)
 
 ---
